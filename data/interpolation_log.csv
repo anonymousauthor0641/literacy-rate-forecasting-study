@@ -1,0 +1,7 @@
+﻿Country,Missing Year,Previous Observation,Subsequent Observation,Linearly Interpolated Value
+Pakistan,2015,2014 = 56.98,2017 = 59.13,57.7
+Pakistan,2016,2014 = 56.98,2017 = 59.13,58.41
+Pakistan,2020,2019 = 58.00,2021 = 58.86,58.43
+Türkiye,2008,2007 = 88.66,2009 = 90.82,89.74
+Türkiye,2018,2017 = 96.15,2019 = 96.74,96.45
+Türkiye,2020,2019 = 96.74,2021 = 97.26,97.0

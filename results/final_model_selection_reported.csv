@@ -1,0 +1,5 @@
+﻿Country,Selected Final Model,Rolling MAE
+Pakistan,Prophet,0.996
+El Salvador,ARIMA,0.472
+Brazil,Prophet,0.318
+Türkiye,Prophet,0.064

@@ -1,0 +1,13 @@
+﻿Country,Model,Evaluated Test Points,MAE,MSE,RMSE,DTW
+Pakistan,Naive Persistence,4,1.065,1.544,1.243,0.942
+Pakistan,ARIMA,4,1.108,2.174,1.475,2.017
+Pakistan,Prophet,4,0.996,1.546,1.243,1.679
+El Salvador,Naive Persistence,6,0.488,0.332,0.577,0.936
+El Salvador,ARIMA,6,0.472,0.352,0.593,1.321
+El Salvador,Prophet,6,0.502,0.364,0.604,1.384
+Brazil,Naive Persistence,6,0.453,0.305,0.553,0.761
+Brazil,ARIMA,6,0.32,0.131,0.361,0.845
+Brazil,Prophet,6,0.318,0.145,0.381,0.776
+Türkiye,Naive Persistence,4,0.275,0.076,0.275,0.541
+Türkiye,ARIMA,4,0.09,0.008,0.09,0.18
+Türkiye,Prophet,4,0.064,0.006,0.076,0.153

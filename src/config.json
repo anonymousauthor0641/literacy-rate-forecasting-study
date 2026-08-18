@@ -1,0 +1,75 @@
+{
+  "analysis_period": [
+    2006,
+    2021
+  ],
+  "forecast_period": [
+    2022,
+    2028
+  ],
+  "focal_forecast_years": [
+    2026,
+    2027,
+    2028
+  ],
+  "rolling_test_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "excluded_interpolated_test_years": {
+    "Pakistan": [
+      2016,
+      2020
+    ],
+    "El Salvador": [],
+    "Brazil": [],
+    "Türkiye": [
+      2018,
+      2020
+    ]
+  },
+  "arima_models": {
+    "Pakistan": {
+      "order": [
+        1,
+        1,
+        0
+      ],
+      "trend": "t"
+    },
+    "El Salvador": {
+      "order": [
+        1,
+        1,
+        0
+      ],
+      "trend": "t"
+    },
+    "Brazil": {
+      "order": [
+        0,
+        1,
+        0
+      ],
+      "trend": "t"
+    },
+    "Türkiye": {
+      "order": [
+        1,
+        1,
+        0
+      ],
+      "trend": "t"
+    }
+  },
+  "final_models": {
+    "Pakistan": "Prophet",
+    "El Salvador": "ARIMA",
+    "Brazil": "Prophet",
+    "Türkiye": "Prophet"
+  }
+}

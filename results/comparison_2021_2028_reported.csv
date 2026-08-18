@@ -1,0 +1,5 @@
+﻿Country,HDI Category,Selected Model,Observed 2021,Forecast 2026,Forecast 2027,Forecast 2028,Change 2021–2028 (percentage points)
+Pakistan,Low Human Development,Prophet,58.86,60.275,60.542,60.808,1.948
+El Salvador,Medium Human Development,ARIMA,89.06,92.41,92.249,93.277,4.217
+Brazil,High Human Development,Prophet,94.77,97.19,97.651,98.111,3.341
+Türkiye,Very High Human Development,Prophet,97.26,98.66,98.937,99.214,1.954
